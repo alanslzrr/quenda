@@ -32,6 +32,8 @@
 
 https://github.com/user-attachments/assets/0bc4fe8a-f117-4a17-a7b1-28e18f68d9b9
 
+La [presentación del proyecto](https://alansalazar.com/es/projects/quenda/1) recorre en once diapositivas la demostración, la gestión de reservas simultáneas, los permisos y la prueba de carga.
+
 ## Visión general
 
 Muchos ayuntamientos, sobre todo los de menor tamaño, siguen gestionando sus pistas, salas y pabellones por teléfono, correo electrónico o atención presencial, con poca visibilidad de la disponibilidad real y procesos de modificación y cancelación poco ágiles. Quenda ofrece a la ciudadanía un servicio web para consultar, reservar, modificar y cancelar, y al personal municipal las herramientas para mantener instalaciones, horarios, normas e indicadores.
